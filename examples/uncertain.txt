@@ -1,0 +1,1 @@
+Members can renew a book once if no one else has requested it, and the renewal is available online.

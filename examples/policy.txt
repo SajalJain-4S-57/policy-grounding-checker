@@ -1,0 +1,5 @@
+Northstar Library members may borrow up to five books at a time.
+Books are due 14 days after checkout.
+Members can renew a book once if no one else has requested it.
+Late returns incur a fee of $1 per day, capped at $10 per book.
+The library sends a reminder email three days before a book is due.
